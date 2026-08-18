@@ -1,0 +1,17 @@
+students = [
+    {"id": 1, "name": "Nguyen Van A", "email": "a@example.com"},
+    {"id": 2, "name": "Tran Thi B", "email": "b@example.com"}
+]
+
+def get_students():
+    return students
+
+def get_student(student_id):
+    for student in students:
+        if student["id"] == student_id:
+            return student
+    return None
+
+def search_student (student_id
+
+if __name__ == "__main__":
